@@ -69,7 +69,7 @@ input,textarea{outline:none}
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
 <script type="text/babel" data-presets="react">
 const CFG={"slug": "energia-previsao-demanda", "titulo": "Previsão de Demanda de Energia", "vertical": "Energia", "descricao": "Previsão de carga e demanda de energia elétrica com redes neurais. Apoia o planejamento da operação, reduz custos e melhora a confiabilidade do sistema.", "ia": ["Neural Networks", "LSTM", "Time Series"], "demo": "forecast", "fonte": "ONS + EPE", "fonteUrl": "https://www.ons.org.br", "kpis": [{"label": "MAPE", "value": "2.1%", "delta": "-1.4%"}, {"label": "Horizonte", "value": "7 dias", "delta": ""}, {"label": "Economia", "value": "R$ 32M", "delta": ""}, {"label": "Confiab.", "value": "+99.8%", "delta": ""}], "chartType": "line", "chartLabel": "Demanda de Carga Projetada", "series": [34.8, 35.5, 46.0, 49.1, 51.7, 52.7, 59.5, 55.7, 50.1, 51.4, 44.9, 39.8, 36.8, 44.2, 45.8, 48.7, 51.8, 61.8, 61.9, 59.5, 62.9, 56.6, 49.9, 43.8], "features": ["Previsão de carga horária", "Planejamento da operação", "Redução de custo de despacho", "Integração de renováveis", "Confiabilidade do sistema"], "color": "#eab308", "icon": "⚡", "portfolioUrl": "https://jhondados.github.io/portfolio", "githubUser": "jhondados", "criado": "07/09/2025", "criadoISO": "2025-09-07"};
 const {useState,useEffect,useRef,useMemo}=React;
